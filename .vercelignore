@@ -1,0 +1,112 @@
+# Development files
+.env*
+.env.local
+.env.development
+.env.test
+*.log
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build directories
+dist/
+build/
+.next/
+
+# Cache directories
+.cache/
+.npm/
+.yarn/
+.pnp.*
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Operating system files
+.DS_Store
+Thumbs.db
+*.tmp
+*.temp
+
+# Test files
+__tests__/
+*.test.ts
+*.test.tsx
+*.spec.ts
+*.spec.tsx
+coverage/
+
+# Documentation
+docs/
+*.md
+!README.md
+
+# Git files
+.git/
+.gitignore
+.gitattributes
+
+# MongoDB and Redis tools
+mongosh/
+
+# Development scripts
+start-dev.bat
+test-*.mjs
+seed-*.mjs
+
+# TypeScript config (keep server tsconfig)
+tsconfig.app.json
+tsconfig.node.json
+
+# Build tools config
+eslint.config.js
+postcss.config.js
+tailwind.config.js
+vite.config.ts
+
+# Package files (keep package.json and package-lock.json for dependencies)
+# package-lock.json is needed for exact dependency versions
+
+# Vercel files (keep vercel.json)
+.vercel/
+
+# Source maps in production
+*.map
+
+# Temporary files
+*.pid
+*.seed
+*.pid.lock
+
+# Runtime data
+pids/
+logs/
+*.tgz
+
+# Optional npm cache directory
+.npm
+
+# Optional REPL history
+.node_repl_history
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn Integrity file
+.yarn-integrity
+
+# Serverless directories
+.serverless/
+
+# FuseBox cache
+.fusebox/
+
+# DynamoDB Local files
+.dynamodb/
